@@ -1,0 +1,10 @@
+Starting project at /home/ubuntu/streamflix-github
+NativeWind made the following changes to your project to support TypeScript:
+  - Created nativewind-env.d.ts
+React Compiler enabled
+Metro is running in CI mode, reloads are disabled. Remove CI=true to enable watch mode.
+Starting Metro Bundler
+Tunnel connected.
+Tunnel ready.
+Waiting on http://localhost:8081
+Logs for your project will appear below.
