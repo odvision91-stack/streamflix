@@ -56,3 +56,10 @@ pnpm dev
 
 - O servidor backend iniciará na porta especificada.
 - O aplicativo Expo iniciará e você poderá abri-lo em um emulador/simulador ou em seu dispositivo físico usando o aplicativo Expo Go.
+
+## Guias Adicionais
+
+Para ajudar no processo de publicação e configuração, incluímos os seguintes guias:
+
+- **GUIA_PUBLICACAO_GITHUB.md**: Passo a passo detalhado para subir este projeto para o seu GitHub.
+- **PAT_GITHUB_GUIDE.md**: Instruções sobre como gerar e usar o Personal Access Token (PAT) para autenticação segura.

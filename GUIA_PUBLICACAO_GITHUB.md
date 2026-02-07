@@ -35,7 +35,7 @@ git remote add origin https://github.com/SEU_USUARIO/streamflix.git
 git push -u origin main
 ```
 
-Se solicitado, insira suas credenciais do GitHub.
+Se solicitado, insira suas credenciais do GitHub. **Nota**: O GitHub exige o uso de um **Personal Access Token (PAT)** em vez da sua senha comum para autenticação via linha de comando. Consulte o arquivo `PAT_GITHUB_GUIDE.md` para o passo a passo de como gerar e usar seu token.
 
 ### 3. Verificar a Publicação
 
